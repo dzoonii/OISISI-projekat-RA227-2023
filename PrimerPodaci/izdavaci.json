@@ -1,0 +1,20 @@
+[
+  {
+    "Sifra": "IZD-001",
+    "Naziv": "Laguna",
+    "SefId": 1,
+    "Id": 1
+  },
+  {
+    "Sifra": "IZD-002",
+    "Naziv": "Vulkan",
+    "SefId": 2,
+    "Id": 2
+  },
+  {
+    "Sifra": "IZD-003",
+    "Naziv": "Evro-Giunti",
+    "SefId": 3,
+    "Id": 3
+  }
+]

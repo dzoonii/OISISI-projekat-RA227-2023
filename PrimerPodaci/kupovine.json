@@ -1,0 +1,98 @@
+[
+  {
+    "PosetilacId": 1,
+    "KnjigaId": 1,
+    "DatumKupovine": "2025-06-01T00:00:00",
+    "Ocena": 5,
+    "Komentar": "Odlicna knjiga.",
+    "Id": 1
+  },
+  {
+    "PosetilacId": 1,
+    "KnjigaId": 3,
+    "DatumKupovine": "2025-06-03T00:00:00",
+    "Ocena": 4,
+    "Komentar": "Dobro, preporuka.",
+    "Id": 2
+  },
+  {
+    "PosetilacId": 2,
+    "KnjigaId": 2,
+    "DatumKupovine": "2025-06-11T00:00:00",
+    "Ocena": 5,
+    "Komentar": "Moja omiljena.",
+    "Id": 3
+  },
+  {
+    "PosetilacId": 2,
+    "KnjigaId": 7,
+    "DatumKupovine": "2025-06-16T00:00:00",
+    "Ocena": 3,
+    "Komentar": "Tezak stil.",
+    "Id": 4
+  },
+  {
+    "PosetilacId": 3,
+    "KnjigaId": 5,
+    "DatumKupovine": "2025-06-23T00:00:00",
+    "Ocena": 4,
+    "Komentar": "Lepo napisano.",
+    "Id": 5
+  },
+  {
+    "PosetilacId": 3,
+    "KnjigaId": 6,
+    "DatumKupovine": "2025-06-24T00:00:00",
+    "Ocena": 5,
+    "Komentar": "Sjajno.",
+    "Id": 6
+  },
+  {
+    "PosetilacId": 4,
+    "KnjigaId": 1,
+    "DatumKupovine": "2025-06-28T00:00:00",
+    "Ocena": 4,
+    "Komentar": "Klasik.",
+    "Id": 7
+  },
+  {
+    "PosetilacId": 5,
+    "KnjigaId": 8,
+    "DatumKupovine": "2025-07-14T00:00:00",
+    "Ocena": 5,
+    "Komentar": "Odlicno.",
+    "Id": 8
+  },
+  {
+    "PosetilacId": 6,
+    "KnjigaId": 9,
+    "DatumKupovine": "2025-07-24T00:00:00",
+    "Ocena": 3,
+    "Komentar": "Prosecno.",
+    "Id": 9
+  },
+  {
+    "PosetilacId": 7,
+    "KnjigaId": 10,
+    "DatumKupovine": "2025-08-03T00:00:00",
+    "Ocena": 4,
+    "Komentar": "Zanimljivo.",
+    "Id": 10
+  },
+  {
+    "PosetilacId": 8,
+    "KnjigaId": 4,
+    "DatumKupovine": "2025-08-06T00:00:00",
+    "Ocena": 5,
+    "Komentar": "Remek-delo.",
+    "Id": 11
+  },
+  {
+    "PosetilacId": 9,
+    "KnjigaId": 3,
+    "DatumKupovine": "2025-08-14T00:00:00",
+    "Ocena": 2,
+    "Komentar": "Nije za mene.",
+    "Id": 12
+  }
+]

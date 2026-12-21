@@ -1,0 +1,57 @@
+[
+  {
+    "Ime": "Ivo",
+    "Prezime": "Andric",
+    "DatumRodjenja": "1962-05-14T00:00:00",
+    "AdresaId": 11,
+    "Telefon": "061000000",
+    "Email": "autor1@primer.rs",
+    "BrojLicneKarte": "010000000",
+    "GodineIskustva": 22,
+    "Id": 1
+  },
+  {
+    "Ime": "Mesa",
+    "Prezime": "Selimovic",
+    "DatumRodjenja": "1970-03-02T00:00:00",
+    "AdresaId": 12,
+    "Telefon": "061001111",
+    "Email": "autor2@primer.rs",
+    "BrojLicneKarte": "010007919",
+    "GodineIskustva": 18,
+    "Id": 2
+  },
+  {
+    "Ime": "Danilo",
+    "Prezime": "Kis",
+    "DatumRodjenja": "1975-08-21T00:00:00",
+    "AdresaId": 13,
+    "Telefon": "061002222",
+    "Email": "autor3@primer.rs",
+    "BrojLicneKarte": "010015838",
+    "GodineIskustva": 12,
+    "Id": 3
+  },
+  {
+    "Ime": "Milorad",
+    "Prezime": "Pavic",
+    "DatumRodjenja": "1985-11-09T00:00:00",
+    "AdresaId": 14,
+    "Telefon": "061003333",
+    "Email": "autor4@primer.rs",
+    "BrojLicneKarte": "010023757",
+    "GodineIskustva": 8,
+    "Id": 4
+  },
+  {
+    "Ime": "Isidora",
+    "Prezime": "Sekulic",
+    "DatumRodjenja": "1992-01-30T00:00:00",
+    "AdresaId": 15,
+    "Telefon": "061004444",
+    "Email": "autor5@primer.rs",
+    "BrojLicneKarte": "010031676",
+    "GodineIskustva": 3,
+    "Id": 5
+  }
+]

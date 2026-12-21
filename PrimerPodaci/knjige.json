@@ -1,0 +1,133 @@
+[
+  {
+    "Isbn": "978-86-1000-1",
+    "Naziv": "Na Drini cuprija",
+    "Zanr": "Roman",
+    "GodinaIzdanja": 1945,
+    "Cena": 1200,
+    "BrojStrana": 320,
+    "IzdavacId": 1,
+    "AutoriIds": [
+      1
+    ],
+    "Id": 1
+  },
+  {
+    "Isbn": "978-86-1013-2",
+    "Naziv": "Prokleta avlija",
+    "Zanr": "Roman",
+    "GodinaIzdanja": 1954,
+    "Cena": 950,
+    "BrojStrana": 140,
+    "IzdavacId": 1,
+    "AutoriIds": [
+      1
+    ],
+    "Id": 2
+  },
+  {
+    "Isbn": "978-86-1026-3",
+    "Naziv": "Dervis i smrt",
+    "Zanr": "Roman",
+    "GodinaIzdanja": 1966,
+    "Cena": 1100,
+    "BrojStrana": 430,
+    "IzdavacId": 2,
+    "AutoriIds": [
+      2
+    ],
+    "Id": 3
+  },
+  {
+    "Isbn": "978-86-1039-4",
+    "Naziv": "Tvrdjava",
+    "Zanr": "Roman",
+    "GodinaIzdanja": 1970,
+    "Cena": 1050,
+    "BrojStrana": 400,
+    "IzdavacId": 2,
+    "AutoriIds": [
+      2
+    ],
+    "Id": 4
+  },
+  {
+    "Isbn": "978-86-1052-5",
+    "Naziv": "Basta pepeo",
+    "Zanr": "Roman",
+    "GodinaIzdanja": 1965,
+    "Cena": 990,
+    "BrojStrana": 210,
+    "IzdavacId": 3,
+    "AutoriIds": [
+      3
+    ],
+    "Id": 5
+  },
+  {
+    "Isbn": "978-86-1065-6",
+    "Naziv": "Grobnica za Borisa Davidovica",
+    "Zanr": "Price",
+    "GodinaIzdanja": 1976,
+    "Cena": 1150,
+    "BrojStrana": 180,
+    "IzdavacId": 3,
+    "AutoriIds": [
+      3
+    ],
+    "Id": 6
+  },
+  {
+    "Isbn": "978-86-1078-7",
+    "Naziv": "Hazarski recnik",
+    "Zanr": "Roman",
+    "GodinaIzdanja": 1984,
+    "Cena": 1500,
+    "BrojStrana": 330,
+    "IzdavacId": 3,
+    "AutoriIds": [
+      4
+    ],
+    "Id": 7
+  },
+  {
+    "Isbn": "978-86-1091-8",
+    "Naziv": "Predeo slikan cajem",
+    "Zanr": "Roman",
+    "GodinaIzdanja": 1988,
+    "Cena": 1300,
+    "BrojStrana": 390,
+    "IzdavacId": 2,
+    "AutoriIds": [
+      4
+    ],
+    "Id": 8
+  },
+  {
+    "Isbn": "978-86-1104-9",
+    "Naziv": "Kronika provincijskog grada",
+    "Zanr": "Poezija",
+    "GodinaIzdanja": 2015,
+    "Cena": 850,
+    "BrojStrana": 120,
+    "IzdavacId": 1,
+    "AutoriIds": [
+      5
+    ],
+    "Id": 9
+  },
+  {
+    "Isbn": "978-86-1117-10",
+    "Naziv": "Zbornik price",
+    "Zanr": "Price",
+    "GodinaIzdanja": 2018,
+    "Cena": 1000,
+    "BrojStrana": 260,
+    "IzdavacId": 2,
+    "AutoriIds": [
+      5,
+      4
+    ],
+    "Id": 10
+  }
+]

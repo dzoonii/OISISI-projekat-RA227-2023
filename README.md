@@ -30,6 +30,9 @@ nego ih `SajamService` popunjava posle učitavanja i posle svake izmene.
 
 ## Podaci
 Podaci se čuvaju u folderu `Podaci` pored izvršnog fajla (npr. `bin\Debug\net8.0\Podaci`).
+
+### Primer podataka
+U folderu `PrimerPodaci` nalaze se gotovi JSON fajlovi (15 adresa, 5 autora, 3 izdavača, 10 knjiga, 10 posetilaca, 12 kupovina). Za probu ih iskopirajte u folder `Podaci` pored izvršnog fajla (pre prvog pokretanja ili dok je aplikacija zatvorena).
 Učitavaju se pri pokretanju, a upisuju posle svake izmene i pri zatvaranju aplikacije.
 Putanje se grade pomoću `Path.DirectorySeparatorChar`.
 

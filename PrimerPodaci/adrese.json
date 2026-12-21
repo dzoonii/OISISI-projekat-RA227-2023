@@ -1,0 +1,107 @@
+[
+  {
+    "Ulica": "Bulevar oslobodjenja",
+    "Broj": "1",
+    "Grad": "Novi Sad",
+    "Drzava": "Srbija",
+    "Id": 1
+  },
+  {
+    "Ulica": "Zmaj Jovina",
+    "Broj": "8",
+    "Grad": "Beograd",
+    "Drzava": "Srbija",
+    "Id": 2
+  },
+  {
+    "Ulica": "Futoska",
+    "Broj": "15",
+    "Grad": "Nis",
+    "Drzava": "Srbija",
+    "Id": 3
+  },
+  {
+    "Ulica": "Njegoseva",
+    "Broj": "22",
+    "Grad": "Subotica",
+    "Drzava": "Srbija",
+    "Id": 4
+  },
+  {
+    "Ulica": "Kralja Petra",
+    "Broj": "29",
+    "Grad": "Kragujevac",
+    "Drzava": "Srbija",
+    "Id": 5
+  },
+  {
+    "Ulica": "Hajduk Veljkova",
+    "Broj": "36",
+    "Grad": "Novi Sad",
+    "Drzava": "Srbija",
+    "Id": 6
+  },
+  {
+    "Ulica": "Strazilovska",
+    "Broj": "3",
+    "Grad": "Beograd",
+    "Drzava": "Srbija",
+    "Id": 7
+  },
+  {
+    "Ulica": "Dunavska",
+    "Broj": "10",
+    "Grad": "Nis",
+    "Drzava": "Srbija",
+    "Id": 8
+  },
+  {
+    "Ulica": "Kisacka",
+    "Broj": "17",
+    "Grad": "Subotica",
+    "Drzava": "Srbija",
+    "Id": 9
+  },
+  {
+    "Ulica": "Radnicka",
+    "Broj": "24",
+    "Grad": "Kragujevac",
+    "Drzava": "Srbija",
+    "Id": 10
+  },
+  {
+    "Ulica": "Temerinska",
+    "Broj": "31",
+    "Grad": "Novi Sad",
+    "Drzava": "Srbija",
+    "Id": 11
+  },
+  {
+    "Ulica": "Gunduliceva",
+    "Broj": "38",
+    "Grad": "Beograd",
+    "Drzava": "Srbija",
+    "Id": 12
+  },
+  {
+    "Ulica": "Jovana Cvijica",
+    "Broj": "5",
+    "Grad": "Nis",
+    "Drzava": "Srbija",
+    "Id": 13
+  },
+  {
+    "Ulica": "Cara Dusana",
+    "Broj": "12",
+    "Grad": "Subotica",
+    "Drzava": "Srbija",
+    "Id": 14
+  },
+  {
+    "Ulica": "Vojvode Stepe",
+    "Broj": "19",
+    "Grad": "Kragujevac",
+    "Drzava": "Srbija",
+    "Id": 15
+  }
+]
