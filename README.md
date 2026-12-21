@@ -7,15 +7,11 @@ Informacioni sistem uprave sajma knjiga: desktop aplikacija (C#, .NET 8) za refe
 | Član tima | Indeks |
 |---|---|
 | Nikola Rogonjić | RA227/2023 |
-| (upisati drugog člana tima) | |
 
 ## Podela posla
-| Domaći | Nikola Rogonjić | Drugi član tima |
-|---|---|---|
-| 1 (model, serijalizacija, 8.1-8.4) | (upisati) | (upisati) |
-| 2 (WPF, 8.5-8.11) | (upisati) | (upisati) |
-
-(Specifikacija: prvi student radi `#posetilac`, `#kupovina`, `#izdavac`, drugi `#autor`, `#knjiga`, `#adresa`.)
+Projekat radi jedan student, Nikola Rogonjić (RA227/2023): svi entiteti
+(posetilac, autor, knjiga, kupovina, izdavač, adresa) i obe kontrolne tačke
+(prvi domaći: model, serijalizacija i funkcionalnosti 8.1-8.4; drugi domaći: WPF, 8.5-8.11).
 
 ## Struktura rešenja (`SajamKnjiga.sln`)
 - `SajamKnjiga.Core` - zajednički sloj, bez korisničkog interfejsa
