@@ -11,8 +11,6 @@
     <TextBlock Text="Autori aplikacije" FontWeight="Bold" Margin="0,14,0,4"/>
     <TextBlock TextWrapping="Wrap"
                Text="Nikola Rogonjić (RA227/2023) - student Fakulteta tehničkih nauka u Novom Sadu. Radi na projektnom zadatku iz predmeta Osnove informacionih sistema i softverskog inženjerstva."/>
-    <TextBlock TextWrapping="Wrap" Margin="0,6,0,0"
-               Text="[Ime i prezime drugog člana tima, broj indeksa i kratka biografija]"/>
     <Button Content="Zatvori" Width="90" HorizontalAlignment="Right" Margin="0,16,0,0" IsCancel="True" IsDefault="True"/>
   </StackPanel>
 </Window>
